@@ -82,7 +82,7 @@ runs:
 
     - name: Upload MageWithABadApple Package
       if: inputs.upload_artifact == 'true'
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v7
       with:
         name: MageWithABadApple_pocketmage
         path: MageWithABadApple/MageWithABadApple.tar
