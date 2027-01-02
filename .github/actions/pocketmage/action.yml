@@ -16,7 +16,7 @@ runs:
         python-version: '3.15'
 
     - name: Cache PlatformIO dependencies
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: |
           ~/.cache/pip
